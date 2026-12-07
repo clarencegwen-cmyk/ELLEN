@@ -1,0 +1,22 @@
+PANDUAN WEBSITE BELAJAR EKONOMI
+
+Isi folder:
+- index.html        : halaman beranda
+- pengertian.html   : pengertian ilmu ekonomi
+- kegiatan.html     : produksi, distribusi, konsumsi
+- penerapan.html    : contoh penerapan ekonomi
+- profil.html       : identitas pembuat
+- style.css         : tampilan seluruh halaman
+
+CARA MENGGUNAKAN:
+1. Ekstrak file ZIP.
+2. Simpan foto pribadi di folder yang sama dengan file HTML.
+3. Ubah nama foto menjadi foto_saya.jpg (atau sesuaikan bagian src di profil.html).
+4. Buka folder di Visual Studio Code.
+5. Buka index.html melalui browser.
+6. Coba semua menu navigasi dan pastikan setiap halaman terbuka.
+
+Catatan:
+- Periksa kembali kelas dan identitas sebelum dikumpulkan.
+- Ganti foto_saya.jpg dengan foto pribadi sendiri.
+- Tugas LKPD meminta modifikasi mandiri; ubah warna, tulisan, atau isi sesuai pemahaman sendiri.
